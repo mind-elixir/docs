@@ -290,7 +290,7 @@ _(Optional)_
 
 </td><td>
 
-(markdown: string, obj: [NodeObj](./mind-elixir.nodeobj.md)<!-- -->&lt;M&gt; \| [Arrow](./mind-elixir.arrow.md)<!-- -->&lt;M&gt; \| [Summary](./mind-elixir.summary.md)<!-- -->) =&gt; string
+(markdown: string, obj: [NodeObj](./mind-elixir.nodeobj.md)<!-- -->&lt;M&gt; \| [Arrow](./mind-elixir.arrow.md)<!-- -->&lt;M&gt; \| [Summary](./mind-elixir.summary.md) \| Group&lt;M&gt;) =&gt; string
 
 
 </td><td>

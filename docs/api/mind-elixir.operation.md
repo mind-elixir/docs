@@ -7,7 +7,7 @@
 **Signature:**
 
 ```typescript
-export type Operation = NodeOperation | SummaryOperation | ArrowOperation | ExpandOperation;
+export type Operation = NodeOperation | SummaryOperation | ArrowOperation | GroupOperation | ExpandOperation;
 ```
-**References:** [NodeOperation](./mind-elixir.nodeoperation.md)<!-- -->, [SummaryOperation](./mind-elixir.summaryoperation.md)<!-- -->, [ArrowOperation](./mind-elixir.arrowoperation.md)<!-- -->, [ExpandOperation](./mind-elixir.expandoperation.md)
+**References:** [NodeOperation](./mind-elixir.nodeoperation.md)<!-- -->, [SummaryOperation](./mind-elixir.summaryoperation.md)<!-- -->, [ArrowOperation](./mind-elixir.arrowoperation.md)<!-- -->, [GroupOperation](./mind-elixir.groupoperation.md)<!-- -->, [ExpandOperation](./mind-elixir.expandoperation.md)
 

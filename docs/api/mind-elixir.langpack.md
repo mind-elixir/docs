@@ -20,5 +20,6 @@ export type LangPack = {
     linkBidirectional: string;
     clickTips: string;
     summary: string;
+    group?: string;
 };
 ```

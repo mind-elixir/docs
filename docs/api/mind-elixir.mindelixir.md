@@ -415,6 +415,40 @@ boolean \| ContextMenuOption
 </td></tr>
 <tr><td>
 
+[createGroup](./mind-elixir.mindelixir.creategroup.md)
+
+
+</td><td>
+
+
+</td><td>
+
+(nodes?: [Topic](./mind-elixir.topic.md)<!-- -->&lt;M&gt;\[\], options?: GroupOptions) =&gt; void
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
+[createGroupFrom](./mind-elixir.mindelixir.creategroupfrom.md)
+
+
+</td><td>
+
+
+</td><td>
+
+(group: Omit&lt;Group, 'id'&gt;) =&gt; void
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
 [createParent](./mind-elixir.mindelixir.createparent.md)
 
 
@@ -509,6 +543,23 @@ boolean \| ContextMenuOption
 </td><td>
 
 [ArrowSvg](./mind-elixir.arrowsvg.md) \| null
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
+[currentGroup](./mind-elixir.mindelixir.currentgroup.md)
+
+
+</td><td>
+
+
+</td><td>
+
+[GroupSvg](./mind-elixir.groupsvg.md) \| null
 
 
 </td><td>
@@ -773,6 +824,23 @@ boolean
 </td></tr>
 <tr><td>
 
+[editGroup](./mind-elixir.mindelixir.editgroup.md)
+
+
+</td><td>
+
+
+</td><td>
+
+(el: [GroupSvg](./mind-elixir.groupsvg.md)<!-- -->) =&gt; void
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
 [editSummary](./mind-elixir.mindelixir.editsummary.md)
 
 
@@ -1020,6 +1088,40 @@ HTMLElement
 </td><td>
 
 (id: string, data: [NodeObj](./mind-elixir.nodeobj.md)<!-- -->&lt;M&gt;) =&gt; [NodeObj](./mind-elixir.nodeobj.md)<!-- -->&lt;M&gt; \| null
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
+[groups](./mind-elixir.mindelixir.groups.md)
+
+
+</td><td>
+
+
+</td><td>
+
+Group&lt;M&gt;\[\]
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
+[groupSvg](./mind-elixir.mindelixir.groupsvg.md)
+
+
+</td><td>
+
+
+</td><td>
+
+SVGElement
 
 
 </td><td>
@@ -1418,7 +1520,7 @@ HTMLElement
 
 </td><td>
 
-(markdown: string, obj: [NodeObj](./mind-elixir.nodeobj.md)<!-- -->&lt;M&gt; \| [Arrow](./mind-elixir.arrow.md)<!-- -->&lt;M&gt; \| [Summary](./mind-elixir.summary.md)<!-- -->) =&gt; string
+(markdown: string, obj: [NodeObj](./mind-elixir.nodeobj.md)<!-- -->&lt;M&gt; \| [Arrow](./mind-elixir.arrow.md)<!-- -->&lt;M&gt; \| [Summary](./mind-elixir.summary.md) \| Group&lt;M&gt;) =&gt; string
 
 
 </td><td>
@@ -1828,6 +1930,23 @@ _(Optional)_
 </td></tr>
 <tr><td>
 
+[removeGroup](./mind-elixir.mindelixir.removegroup.md)
+
+
+</td><td>
+
+
+</td><td>
+
+(id?: string) =&gt; void
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
 [removeNodes](./mind-elixir.mindelixir.removenodes.md)
 
 
@@ -1879,6 +1998,23 @@ _(Optional)_
 </td></tr>
 <tr><td>
 
+[renderGroup](./mind-elixir.mindelixir.rendergroup.md)
+
+
+</td><td>
+
+
+</td><td>
+
+() =&gt; void
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
 [renderSummary](./mind-elixir.mindelixir.rendersummary.md)
 
 
@@ -1905,6 +2041,23 @@ _(Optional)_
 </td><td>
 
 (arrow: [Arrow](./mind-elixir.arrow.md)<!-- -->&lt;M&gt;, patchData: Partial&lt;[Arrow](./mind-elixir.arrow.md)<!-- -->&lt;M&gt;&gt;) =&gt; void
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
+[reshapeGroup](./mind-elixir.mindelixir.reshapegroup.md)
+
+
+</td><td>
+
+
+</td><td>
+
+(group: Group, patchData: Partial&lt;Group&gt;) =&gt; void
 
 
 </td><td>
@@ -2130,6 +2283,23 @@ number
 </td><td>
 
 (link: [ArrowSvg](./mind-elixir.arrowsvg.md)<!-- -->) =&gt; void
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
+[selectGroup](./mind-elixir.mindelixir.selectgroup.md)
+
+
+</td><td>
+
+
+</td><td>
+
+(el: [GroupSvg](./mind-elixir.groupsvg.md)<!-- -->) =&gt; void
 
 
 </td><td>
@@ -2401,6 +2571,23 @@ ResolvedTheme&lt;M&gt;
 </td></tr>
 <tr><td>
 
+[tidyGroup](./mind-elixir.mindelixir.tidygroup.md)
+
+
+</td><td>
+
+
+</td><td>
+
+() =&gt; void
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
 [toCenter](./mind-elixir.mindelixir.tocenter.md)
 
 
@@ -2453,6 +2640,23 @@ boolean
 <tr><td>
 
 [unselectArrow](./mind-elixir.mindelixir.unselectarrow.md)
+
+
+</td><td>
+
+
+</td><td>
+
+() =&gt; void
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
+[unselectGroup](./mind-elixir.mindelixir.unselectgroup.md)
 
 
 </td><td>

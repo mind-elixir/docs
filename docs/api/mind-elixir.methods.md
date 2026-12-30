@@ -10,6 +10,13 @@ Methods that mind-elixir instance can use
 
 ```typescript
 methods: {
+    createSummary: (this: MindElixir, options?: summary.SummaryOptions) => void;
+    createSummaryFrom: (this: MindElixir, summary: Omit<summary.Summary, 'id'>) => void;
+    removeSummary: (this: MindElixir, id: string) => void;
+    selectSummary: (this: MindElixir, el: import("./index").SummarySvg) => void;
+    unselectSummary: (this: MindElixir) => void;
+    renderSummary: (this: MindElixir) => void;
+    editSummary: (this: MindElixir, el: import("./index").SummarySvg) => void;
     scrollIntoView: (this: MindElixir, el: HTMLElement, forceCenter?: boolean) => void;
     selectNode: (this: MindElixir, tpc: import("./index").Topic, isNewNode?: boolean, e?: MouseEvent) => void;
     selectNodes: (this: MindElixir, tpcs: import("./index").Topic[]) => void;
@@ -52,13 +59,15 @@ methods: {
     init(this: MindElixir, data: MindElixirData): Promise<Error | undefined>;
     destroy(this: Partial<MindElixir>): void;
     enableMobileMultiSelect(this: MindElixir, enable: boolean): void;
-    createSummary: (this: MindElixir, options?: summary.SummaryOptions) => void;
-    createSummaryFrom: (this: MindElixir, summary: Omit<summary.Summary, 'id'>) => void;
-    removeSummary: (this: MindElixir, id: string) => void;
-    selectSummary: (this: MindElixir, el: import("./index").SummarySvg) => void;
-    unselectSummary: (this: MindElixir) => void;
-    renderSummary: (this: MindElixir) => void;
-    editSummary: (this: MindElixir, el: import("./index").SummarySvg) => void;
+    renderGroup: (this: MindElixir) => void;
+    createGroup: (this: MindElixir, nodes?: import("./index").Topic[], options?: group.GroupOptions) => void;
+    createGroupFrom: (this: MindElixir, group: Omit<group.Group, 'id'>) => void;
+    removeGroup: (this: MindElixir, id?: string) => void;
+    selectGroup: (this: MindElixir, el: import("./index").GroupSvg) => void;
+    unselectGroup: (this: MindElixir) => void;
+    editGroup: (this: MindElixir, el: import("./index").GroupSvg) => void;
+    reshapeGroup: (this: MindElixir, group: group.Group, patchData: Partial<group.Group>) => void;
+    tidyGroup: (this: MindElixir) => void;
     createArrow: (this: MindElixir, from: import("./index").Topic, to: import("./index").Topic, options?: arrow.ArrowOptions) => void;
     createArrowFrom: (this: MindElixir, arrow: Omit<arrow.Arrow, 'id'>) => void;
     removeArrow: (this: MindElixir, linkSvg?: import("./index").ArrowSvg) => void;

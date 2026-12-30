@@ -13,6 +13,7 @@ export type MindElixirData<M = any> = {
     nodeData: NodeObj<M>;
     arrows?: Arrow<M>[];
     summaries?: Summary[];
+    groups?: Group<M>[];
     direction?: 0 | 1 | 2 | 3;
     theme?: Theme<M>;
     compact?: boolean;

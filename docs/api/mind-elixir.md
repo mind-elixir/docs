@@ -103,6 +103,15 @@ Description
 </td></tr>
 <tr><td>
 
+[GroupSvg](./mind-elixir.groupsvg.md)
+
+
+</td><td>
+
+
+</td></tr>
+<tr><td>
+
 [MainLineParams](./mind-elixir.mainlineparams.md)
 
 
@@ -291,6 +300,15 @@ The intersections keep the existing bus API compatible while grouping event name
 </td><td>
 
 Collapse / expand of a node. `expanded` lives in the node data, so folding is a document change like any other and lands on the undo timeline. `recursive` and `level` describe the batch entry points (`expandNodeAll`<!-- -->, Ctrl+K) that touch descendants too.
+
+
+</td></tr>
+<tr><td>
+
+[GroupOperation](./mind-elixir.groupoperation.md)
+
+
+</td><td>
 
 
 </td></tr>

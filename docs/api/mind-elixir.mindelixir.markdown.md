@@ -7,5 +7,5 @@
 **Signature:**
 
 ```typescript
-markdown?: (markdown: string, obj: NodeObj<M> | Arrow<M> | Summary) => string;
+markdown?: (markdown: string, obj: NodeObj<M> | Arrow<M> | Summary | Group<M>) => string;
 ```

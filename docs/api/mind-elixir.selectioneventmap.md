@@ -17,6 +17,8 @@ export type SelectionEventMap = {
     unselectArrow: () => void;
     selectSummary: (summary: Summary) => void;
     unselectSummary: () => void;
+    selectGroup: (group: Group) => void;
+    unselectGroup: () => void;
 };
 ```
 **References:** [NodeObj](./mind-elixir.nodeobj.md)<!-- -->, [Arrow](./mind-elixir.arrow.md)<!-- -->, [Summary](./mind-elixir.summary.md)
